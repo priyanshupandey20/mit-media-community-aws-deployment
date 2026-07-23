@@ -28,7 +28,7 @@
             <li class="bg-gray-200 p-2 rounded-lg text-gray-700 flex items-center">🔏 Privacy Policy</li>
             <li class="bg-gray-200 p-2 rounded-lg text-gray-700 flex items-center">⚖️ Terms of Use</li>
             <li class="bg-gray-200 p-2 rounded-lg text-gray-700 flex items-center">📞 Contact & Support</li>
-            <li class="bg-gray-200 p-2 rounded-lg text-gray-700 flex items-center"><a href="https://dprdigitalinnovations.com/mit-media-community/admin/logout.php">🚪 Logout</a></li>
+            <li class="bg-gray-200 p-2 rounded-lg text-gray-700 flex items-center"><a href="https://mitmedia.site/admin/logout.php">🚪 Logout</a></li>
         </ul>
     </div>
 

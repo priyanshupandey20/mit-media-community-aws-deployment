@@ -5,7 +5,7 @@ error_reporting(E_ALL);
 session_start();
 
 if (!isset($_SESSION['student_id'])) {
-    header("Location: https://dprdigitalinnovations.com/mit-media-community/login/");
+    header("Location: https://mitmedia.site/login/");
     exit();
 }
 
@@ -60,7 +60,7 @@ $stmt->close();
 
     <!-- Header -->
     <div class="flex items-center gap-3 bg-white p-3 sm:p-4 rounded-lg shadow mb-3 sm:mb-4">
-        <img src="https://dprdigitalinnovations.com/mit-media-community/sign-up/<?= htmlspecialchars($receiverPic) ?>" class="w-10 h-10 sm:w-12 sm:h-12 rounded-full object-cover">
+        <img src="https://mitmedia.site/sign-up/<?= htmlspecialchars($receiverPic) ?>" class="w-10 h-10 sm:w-12 sm:h-12 rounded-full object-cover">
         <div class="min-w-0">
             <h2 class="text-base sm:text-lg font-bold truncate"><?= htmlspecialchars($receiverName) ?></h2>
             <p class="text-xs sm:text-sm text-gray-500 truncate">@<?= htmlspecialchars($receiverId) ?></p>

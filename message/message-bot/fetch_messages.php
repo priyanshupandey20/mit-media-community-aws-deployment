@@ -27,7 +27,7 @@ $messages = $result->fetch_all(MYSQLI_ASSOC);
 $stmt->close();
 
 function getMediaHTML($mediaPath, $mediaType) {
-    $fileUrl = "https://dprdigitalinnovations.com/mit-media-community/message/message-bot/uploads/messages/" . rawurlencode($mediaPath);
+    $fileUrl = "https://mitmedia.site/message/message-bot/uploads/messages/" . rawurlencode($mediaPath);
     $mediaStyles = "max-w-[240px] max-h-[300px] w-auto h-auto rounded";
 
     if (str_starts_with($mediaType, 'image/')) {
@@ -57,7 +57,7 @@ function getMediaHTML($mediaPath, $mediaType) {
 
 foreach ($messages as $msg):
     $isMe = $msg['sender_id'] === $loggedInStudentId;
-    $picUrl = "https://dprdigitalinnovations.com/mit-media-community/sign-up/" . htmlspecialchars($msg['profile_pic']);
+    $picUrl = "https://mitmedia.site/sign-up/" . htmlspecialchars($msg['profile_pic']);
     $formattedTime = date("g:i A", strtotime($msg['created_at']));
     $messageId = (int) $msg['id'];
 ?>

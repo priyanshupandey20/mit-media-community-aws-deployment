@@ -115,7 +115,7 @@
             
             <button type="submit" class="w-full bg-blue-600 hover:bg-blue-800 text-white font-bold py-3 px-6 rounded-lg text-lg transition shadow-lg">Sign Up</button>
             
-            <p class="text-center text-gray-700 mt-4">Already have an account? <a href="https://dprdigitalinnovations.com/mit-media-community/login/" class="text-blue-600 hover:underline">Login here</a></p>
+            <p class="text-center text-gray-700 mt-4">Already have an account? <a href="https://mitmedia.site/login/" class="text-blue-600 hover:underline">Login here</a></p>
         </form>
 
     </div>

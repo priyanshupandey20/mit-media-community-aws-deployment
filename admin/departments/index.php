@@ -6,7 +6,7 @@ ini_set('display_errors', 1);
 session_start();
 
 if (!isset($_SESSION['mitmediacommunity'])) {
-    header("Location: https://dprdigitalinnovations.com/mit-media-community/admin/login/");
+    header("Location: https://mitmedia.site/admin/login/");
     exit();
 }
 
@@ -32,7 +32,7 @@ $conn->close();
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Departments - MIT Media Community</title>
-  <link rel="icon" type="image/x-icon" href="https://dprdigitalinnovations.com/mit-media-community/home/assets/logo.png">
+  <link rel="icon" type="image/x-icon" href="https://mitmedia.site/home/assets/logo.png">
       <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   <style>
     .active {

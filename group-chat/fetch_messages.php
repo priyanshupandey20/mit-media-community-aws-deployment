@@ -10,7 +10,7 @@ if (session_status() === PHP_SESSION_NONE) {
 
 // Check if the user is logged in
 if (!isset($_SESSION['student_id'])) {
-    header("Location: https://dprdigitalinnovations.com/mit-media-community/login/");
+    header("Location: https://mitmedia.site/login/");
     exit();
 }
 

@@ -10,19 +10,19 @@
 
   <!-- Bottom Navigation Panel (small screens only) -->
   <div class="fixed bottom-0 left-0 w-full bg-white border-t shadow-md flex justify-around items-center py-2 lg:hidden z-[9999]">
-    <a href="/mit-media-community/home/" class="flex flex-col items-center text-gray-700 hover:text-blue-600">
+    <a href="/home/" class="flex flex-col items-center text-gray-700 hover:text-blue-600">
       <span class="text-xl">🏠</span>
       <span class="text-xs">Home</span>
     </a>
-    <a href="/mit-media-community/friends/" class="flex flex-col items-center text-gray-700 hover:text-blue-600">
+    <a href="/friends/" class="flex flex-col items-center text-gray-700 hover:text-blue-600">
       <span class="text-xl">👥</span>
       <span class="text-xs">Friends</span>
     </a>
-    <a href="/mit-media-community/group-chat/" class="flex flex-col items-center text-gray-700 hover:text-blue-600">
+    <a href="/group-chat/" class="flex flex-col items-center text-gray-700 hover:text-blue-600">
       <span class="text-xl">💬</span>
       <span class="text-xs">Chat</span>
     </a>
-    <a href="/mit-media-community/profile/" class="flex flex-col items-center text-gray-700 hover:text-blue-600">
+    <a href="/profile/" class="flex flex-col items-center text-gray-700 hover:text-blue-600">
       <span class="text-xl">👤</span>
       <span class="text-xs">Profile</span>
     </a>
@@ -38,22 +38,22 @@
       <button id="closeBtn" class="self-end mb-4 text-gray-600 hover:text-gray-900">✕ Close</button>
         <ul class="space-y-3">
         <li>
-            <a href="https://dprdigitalinnovations.com/mit-media-community/departments/" class="flex items-center px-2 py-1 hover:bg-gray-100 rounded">
+            <a href="https://mitmedia.site/departments/" class="flex items-center px-2 py-1 hover:bg-gray-100 rounded">
             <span class="text-xl mr-2">🏢</span> Department
             </a>
         </li>
         <li>
-            <a href="https://dprdigitalinnovations.com/mit-media-community/teachers/" class="flex items-center px-2 py-1 hover:bg-gray-100 rounded">
+            <a href="https://mitmedia.site/teachers/" class="flex items-center px-2 py-1 hover:bg-gray-100 rounded">
             <span class="text-xl mr-2">👩‍🏫</span> Teacher
             </a>
         </li>
         <li>
-            <a href="https://dprdigitalinnovations.com/mit-media-community/notifications/" class="flex items-center px-2 py-1 hover:bg-gray-100 rounded">
+            <a href="https://mitmedia.site/notifications/" class="flex items-center px-2 py-1 hover:bg-gray-100 rounded">
             <span class="text-xl mr-2">🔔</span> Notification
             </a>
         </li>
         <li>
-            <a href="https://dprdigitalinnovations.com/mit-media-community/gripe/" class="flex items-center px-2 py-1 hover:bg-gray-100 rounded">
+            <a href="https://mitmedia.site/gripe/" class="flex items-center px-2 py-1 hover:bg-gray-100 rounded">
             <span class="text-xl mr-2">💬</span> Gripe
             </a>
         </li>
@@ -67,7 +67,7 @@
             </button>
             <ul id="settingMenu" class="mt-1 ml-6 space-y-2 hidden">
             <li>
-                <a href="https://dprdigitalinnovations.com/mit-media-community/setting/change-password/" class="flex items-center px-2 py-1 hover:bg-gray-100 rounded">
+                <a href="https://mitmedia.site/setting/change-password/" class="flex items-center px-2 py-1 hover:bg-gray-100 rounded">
                 <span class="text-xl mr-2">🔑</span> Change Password
                 </a>
             </li>
@@ -84,12 +84,12 @@
             </ul>
         </li>
         <li>
-            <a href="https://dprdigitalinnovations.com/mit-media-community/friends/friends-request/" class="flex items-center px-2 py-1 hover:bg-gray-100 rounded">
+            <a href="https://mitmedia.site/friends/friends-request/" class="flex items-center px-2 py-1 hover:bg-gray-100 rounded">
             <span class="text-xl mr-2">🤝</span> Friend Request
             </a>
         </li>
         <li>
-            <a href="https://dprdigitalinnovations.com/mit-media-community/message/" class="flex items-center px-2 py-1 hover:bg-gray-100 rounded">
+            <a href="https://mitmedia.site/message/" class="flex items-center px-2 py-1 hover:bg-gray-100 rounded">
             <span class="text-xl mr-2">✉️</span> New Message
             </a>
         </li>
@@ -99,7 +99,7 @@
             </a>
         </li>
         <li>
-            <a href="https://dprdigitalinnovations.com/mit-media-community/logout/" class="flex items-center px-2 py-1 hover:bg-gray-100 rounded">
+            <a href="https://mitmedia.site/logout/" class="flex items-center px-2 py-1 hover:bg-gray-100 rounded">
             <span class="text-xl mr-2">🚪</span> Logout
             </a>
         </li>

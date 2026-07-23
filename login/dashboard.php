@@ -21,7 +21,7 @@ if (!isset($_SESSION['student_id'])) {
 
     <div class="text-center max-w-2xl mx-auto px-6">
         <!-- Logo -->
-        <img src="https://dprdigitalinnovations.com/mit-media-community/home/assets/logo.png" alt="MIT Logo" class="w-28 mx-auto mb-4 rounded-full shadow-lg">
+        <img src="https://mitmedia.site/home/assets/logo.png" alt="MIT Logo" class="w-28 mx-auto mb-4 rounded-full shadow-lg">
 
         <!-- Title & Description -->
         <h1 class="text-5xl font-bold text-blue-400">MIT Media Community</h1>

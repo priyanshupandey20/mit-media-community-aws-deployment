@@ -4,7 +4,7 @@ if (session_status() === PHP_SESSION_NONE) {
 }
 
 if (!isset($_SESSION['student_id'])) {
-    header("Location: https://dprdigitalinnovations.com/mit-media-community/login/");
+    header("Location: https://mitmedia.site/login/");
     exit();
 }
 ?>
@@ -16,7 +16,7 @@ if (!isset($_SESSION['student_id'])) {
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Notifications - MIT Media Community</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link rel="icon" type="image/x-icon" href="https://dprdigitalinnovations.com/mit-media-community/home/assets/logo.png">
+    <link rel="icon" type="image/x-icon" href="https://mitmedia.site/home/assets/logo.png">
 </head>
 <body class="bg-gray-100 h-screen flex">
     

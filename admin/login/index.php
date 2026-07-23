@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login - MIT Media Community</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link rel="icon" type="image/x-icon" href="https://dprdigitalinnovations.com/mit-media-community/home/assets/logo.png">
+    <link rel="icon" type="image/x-icon" href="https://mitmedia.site/home/assets/logo.png">
     <style>
         body {
             overflow-x: hidden;

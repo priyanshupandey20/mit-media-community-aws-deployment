@@ -33,8 +33,8 @@ $profile_pic = $user['profile_pic'];
 $cover_photo = $user['cover_photo'];
 
 // Define upload directories
-$profile_upload_dir = $_SERVER['DOCUMENT_ROOT'] . '/mit-media-community/sign-up/profile/';
-$cover_upload_dir = $_SERVER['DOCUMENT_ROOT'] . '/mit-media-community/sign-up/cover-photo/';
+$profile_upload_dir = $_SERVER['DOCUMENT_ROOT'] . '/sign-up/profile/';
+$cover_upload_dir = $_SERVER['DOCUMENT_ROOT'] . '/sign-up/cover-photo/';
 
 // Ensure directories exist
 if (!is_dir($profile_upload_dir)) {
@@ -84,9 +84,9 @@ if (!empty($update_fields)) {
     $update_query = "UPDATE users SET " . implode(', ', $update_fields) . " WHERE student_id='$student_id'";
     
     if (mysqli_query($conn, $update_query)) {
-        echo "<script>alert('Profile updated successfully!'); window.location.href='https://dprdigitalinnovations.com/mit-media-community/profile/?success=1';</script>";
+        echo "<script>alert('Profile updated successfully!'); window.location.href='https://mitmedia.site/profile/?success=1';</script>";
     } else {
-        echo "<script>alert('Error updating profile: " . mysqli_error($conn) . "'); window.location.href='https://dprdigitalinnovations.com/mit-media-community/profile/?error=1';</script>";
+        echo "<script>alert('Error updating profile: " . mysqli_error($conn) . "'); window.location.href='https://mitmedia.site/profile/?error=1';</script>";
     }
 }
 

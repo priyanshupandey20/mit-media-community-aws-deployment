@@ -7,7 +7,7 @@ $pass = $_POST['pass'];
 if ($user == "mitmediacommunity" && $pass == "mit@2004") {
     $_SESSION["mitmediacommunity"] = "project";
     
-    header("Location: https://dprdigitalinnovations.com/mit-media-community/admin/departments");
+    header("Location: https://mitmedia.site/admin/departments");
     exit(); 
 } else {
     // Set an error message

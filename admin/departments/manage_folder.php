@@ -30,7 +30,7 @@ $notes_result = $conn->query($notes_sql);
 <head>
   <meta charset="UTF-8">
   <title>Manage <?= htmlspecialchars($department['short_name']) ?></title>
-  <link rel="icon" type="image/x-icon" href="https://dprdigitalinnovations.com/mit-media-community/home/assets/logo.png">
+  <link rel="icon" type="image/x-icon" href="https://mitmedia.site/home/assets/logo.png">
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
 </head>

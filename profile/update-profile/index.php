@@ -43,7 +43,7 @@ $bio = $user['bio'];
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Update Profile - MIT Media Community</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link rel="icon" type="image/x-icon" href="https://dprdigitalinnovations.com/mit-media-community/home/assets/logo.png">
+    <link rel="icon" type="image/x-icon" href="https://mitmedia.site/home/assets/logo.png">
     <script>
         function enableEdit(id) {
             document.getElementById(id).removeAttribute('readonly');
@@ -70,7 +70,7 @@ $bio = $user['bio'];
                 <div class="mb-4 relative">
                 <img 
                     id="coverPreview" 
-                    src="https://dprdigitalinnovations.com/mit-media-community/sign-up/<?php echo $cover_photo; ?>" 
+                    src="https://mitmedia.site/sign-up/<?php echo $cover_photo; ?>" 
                     alt="Cover Picture" 
                     class="w-full h-auto sm:h-48 rounded-lg bg-blue-500 sm:object-cover"
                 />
@@ -82,7 +82,7 @@ $bio = $user['bio'];
                 
                 <!-- Profile Picture -->
                 <div class="mb-4 flex items-center">
-                    <img id="profilePreview" src="https://dprdigitalinnovations.com/mit-media-community/sign-up/<?php echo $profile_pic; ?>" alt="Profile Picture" class="w-20 h-20 rounded-full border object-cover">
+                    <img id="profilePreview" src="https://mitmedia.site/sign-up/<?php echo $profile_pic; ?>" alt="Profile Picture" class="w-20 h-20 rounded-full border object-cover">
                     <input type="file" name="profile_picture" id="profileInput" class="hidden" onchange="document.getElementById('profilePreview').src = window.URL.createObjectURL(this.files[0])">
                     <button type="button" onclick="triggerFileInput('profileInput')" class="ml-4 bg-gray-800 text-white p-2 rounded">✏️</button>
                 </div>

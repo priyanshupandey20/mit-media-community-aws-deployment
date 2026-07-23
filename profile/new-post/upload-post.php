@@ -2,7 +2,7 @@
 session_start(); // Start session at the top
 
 if (!isset($_SESSION['student_id'])) {
-    header("Location: https://dprdigitalinnovations.com/mit-media-community/login/");
+    header("Location: https://mitmedia.site/login/");
     exit();
 }
 
@@ -49,7 +49,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $stmt->bind_param("ssss", $student_id, $post_content, $media_type, $media_url);
 
     if ($stmt->execute()) {
-        echo "<script>alert('Post Uploaded Successfully!'); window.location.href='https://dprdigitalinnovations.com/mit-media-community/profile/?success=1';</script>";
+        echo "<script>alert('Post Uploaded Successfully!'); window.location.href='https://mitmedia.site/profile/?success=1';</script>";
     } else {
         echo "Error: " . $stmt->error;
     }

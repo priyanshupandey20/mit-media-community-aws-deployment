@@ -19,14 +19,14 @@
     <div class="hidden lg:flex w-64 bg-white shadow-lg p-4 flex-col space-y-6 fixed left-0 top-0 h-full overflow-y-auto" id="left_sidebar">
         <h2 class="text-2xl font-bold text-center text-gray-800">MIT Media Community</h2>
         <nav class="space-y-4">
-            <a href="/mit-media-community/home/" class="block p-3 bg-gray-200 rounded-lg text-center menu-link">🏠 Home</a>
-            <a href="/mit-media-community/friends/" class="block p-3 bg-gray-200 rounded-lg text-center menu-link">👥 Friends</a>
-            <a href="/mit-media-community/group-chat/" class="block p-3 bg-gray-200 rounded-lg text-center menu-link">💬 Group Chat</a>
-            <a href="/mit-media-community/departments/" class="block p-3 bg-gray-200 rounded-lg text-center menu-link">🏛️ Department</a>
-            <a href="/mit-media-community/teachers/" class="block p-3 bg-gray-200 rounded-lg text-center menu-link">🎓 Teachers</a>
-            <a href="/mit-media-community/notifications/" class="block p-3 bg-gray-200 rounded-lg text-center menu-link">🔔 Notifications</a>
-            <a href="/mit-media-community/gripe/" class="block p-3 bg-gray-200 rounded-lg text-center menu-link">⚠️ Gripe</a>
-            <a href="/mit-media-community/profile/" class="block p-3 bg-gray-200 rounded-lg text-center menu-link">👤 Profile</a>
+            <a href="/home/" class="block p-3 bg-gray-200 rounded-lg text-center menu-link">🏠 Home</a>
+            <a href="/friends/" class="block p-3 bg-gray-200 rounded-lg text-center menu-link">👥 Friends</a>
+            <a href="/group-chat/" class="block p-3 bg-gray-200 rounded-lg text-center menu-link">💬 Group Chat</a>
+            <a href="/departments/" class="block p-3 bg-gray-200 rounded-lg text-center menu-link">🏛️ Department</a>
+            <a href="/teachers/" class="block p-3 bg-gray-200 rounded-lg text-center menu-link">🎓 Teachers</a>
+            <a href="/notifications/" class="block p-3 bg-gray-200 rounded-lg text-center menu-link">🔔 Notifications</a>
+            <a href="/gripe/" class="block p-3 bg-gray-200 rounded-lg text-center menu-link">⚠️ Gripe</a>
+            <a href="/profile/" class="block p-3 bg-gray-200 rounded-lg text-center menu-link">👤 Profile</a>
         </nav>
     </div>
 

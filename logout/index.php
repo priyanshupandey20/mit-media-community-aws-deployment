@@ -8,6 +8,6 @@ $_SESSION = array();
 session_destroy();
 
 // Redirect to login page or homepage
-header("Location: https://dprdigitalinnovations.com/mit-media-community/login/");
+header("Location: https://mitmedia.site/login/");
 exit();
 ?>

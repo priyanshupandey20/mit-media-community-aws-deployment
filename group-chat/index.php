@@ -8,7 +8,7 @@ if (session_status() === PHP_SESSION_NONE) {
 }
 
 if (!isset($_SESSION['student_id'])) {
-    header("Location: https://dprdigitalinnovations.com/mit-media-community/login/");
+    header("Location: https://mitmedia.site/login/");
     exit();
 }
 
@@ -43,7 +43,7 @@ if (isset($_GET['json']) && $_GET['json'] == 1) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Group Chat - MIT Media Community</title>
-    <link rel="icon" href="https://dprdigitalinnovations.com/mit-media-community/home/assets/logo.png">
+    <link rel="icon" href="https://mitmedia.site/home/assets/logo.png">
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <style>
         .loader {
@@ -121,7 +121,7 @@ function sendEmoji(emoji) {
 <script>
 function startVideoCall() {
     const roomId = 'room-' + Math.random().toString(36).substr(2, 9); // generate unique room
-    const url = 'https://dprdigitalinnovations.com/mit-media-community/group-chat/video-call/index.php?room=' + roomId;
+    const url = 'https://mitmedia.site/group-chat/video-call/index.php?room=' + roomId;
     window.open(url, '_blank');
 }
 </script>
@@ -141,7 +141,7 @@ const myStudentId = <?= json_encode($_SESSION['student_id']) ?>;
 const myProfilePic = <?= json_encode($_SESSION['profile_pic'] ?? 'default.jpg') ?>;
 
 function addMessage(msg) {
-    const baseMediaUrl = "https://dprdigitalinnovations.com/mit-media-community/";
+    const baseMediaUrl = "https://mitmedia.site/";
     let mediaHTML = '';
 
     if (msg.media_path && msg.message_type) {
@@ -158,12 +158,12 @@ function addMessage(msg) {
 
    const msgHTML = `
     <div class="flex items-start space-x-3 relative group" data-id="${msg.id}">
-        <a href="https://dprdigitalinnovations.com/mit-media-community/home/user-profile/index.php?student_id=${msg.student_id}" target="_blank">
+        <a href="https://mitmedia.site/home/user-profile/index.php?student_id=${msg.student_id}" target="_blank">
             <img src="${baseMediaUrl}sign-up/${msg.profile_pic}" class="w-10 h-10 rounded-full hover:opacity-80 transition">
         </a>
         <div class="bg-gray-200 p-3 rounded-lg shadow relative max-w-[80%]">
             <p class="text-gray-700 font-semibold">
-                <a href="https://dprdigitalinnovations.com/mit-media-community/home/user-profile/index.php?student_id=${msg.student_id}" target="_blank" class="text-blue-600 hover:underline">
+                <a href="https://mitmedia.site/home/user-profile/index.php?student_id=${msg.student_id}" target="_blank" class="text-blue-600 hover:underline">
                     ${msg.full_name}
                 </a>
             </p>
@@ -221,7 +221,7 @@ document.querySelector('.send-button').addEventListener('click', () => {
     const loader = document.createElement('div');
     loader.className = 'flex items-start space-x-3 relative';
     loader.innerHTML = `
-        <img src="https://dprdigitalinnovations.com/mit-media-community/sign-up/${myProfilePic}" class="w-10 h-10 rounded-full">
+        <img src="https://mitmedia.site/sign-up/${myProfilePic}" class="w-10 h-10 rounded-full">
         <div class="bg-blue-100 p-3 rounded-lg shadow relative max-w-[80%]">
             <div class="loader border-blue-500"></div>
         </div>`;

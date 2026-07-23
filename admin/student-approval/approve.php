@@ -69,7 +69,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             $mail->isHTML(true);
             $mail->Body = "
                 <div style='font-family: Arial, sans-serif; text-align: center; padding: 20px; border: 1px solid #ddd; border-radius: 10px;'>
-                    <img src='https://dprdigitalinnovations.com/mit-media-community/home/assets/logo.png' alt='MIT Logo' width='100'>
+                    <img src='https://mitmedia.site/home/assets/logo.png' alt='MIT Logo' width='100'>
                     <h2 style='color: #d32f2f;'>MIT Media Community</h2>
                     <p>Dear <strong>$full_name</strong>,</p>
                     <p>Congratulations! Your account has been successfully approved. You now have access to the MIT Media Community platform.</p>
@@ -77,7 +77,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                     <h3>Account Details:</h3>
                     <p><strong>Student ID:</strong> $student_id</p>
                     <p><strong>Registered Email:</strong> $email</p>
-                    <p><strong>Login URL:</strong> <a href='https://dprdigitalinnovations.com/mit-media-community/login/' target='_blank'>Click here to login</a></p>
+                    <p><strong>Login URL:</strong> <a href='https://mitmedia.site/login/' target='_blank'>Click here to login</a></p>
 
                     <p>Use your <strong>Student ID</strong> as your username along with your password to log in.</p>
 
@@ -92,7 +92,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
                     <p>If you have any questions, feel free to reach out.</p>
 
-                    <p style='margin-top: 20px;'><a href='https://dprdigitalinnovations.com/mit-media-community/login/' 
+                    <p style='margin-top: 20px;'><a href='https://mitmedia.site/login/' 
                     style='padding: 12px 24px; background: #3b82f6; color: #ffffff; text-decoration: none; border-radius: 5px; font-size: 16px;'>Login Now</a></p>
 
                     <p>Best Regards, <br><strong>Team MIT Media Community</strong></p>

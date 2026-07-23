@@ -1,7 +1,7 @@
 <?php
 session_start();
 if (!isset($_SESSION['student_id'])) {
-     header("Location: https://dprdigitalinnovations.com/mit-media-community/login/");
+     header("Location: https://mitmedia.site/login/");
     exit();
 }
 $current_user = $_SESSION['student_id'];
@@ -18,10 +18,10 @@ $current_user = $_SESSION['student_id'];
     <link rel="icon" type="image/x-icon" href="assets/logo.png">
     <meta property="og:title" content="MIT Media Community">
     <meta property="og:type" content="website">
-    <meta property="og:image" content="https://dprdigitalinnovations.com/mit-media-community/home/assets/logo.png">
+    <meta property="og:image" content="https://mitmedia.site/home/assets/logo.png">
     <meta property="og:image:width" content="1920">
     <meta property="og:image:height" content="1230">
-    <meta property="og:url" content="https://dprdigitalinnovations.com/mit-media-community/home/index.php">
+    <meta property="og:url" content="https://mitmedia.site/home/index.php">
     <meta name="description" content="MIT Media Community is a collaborative platform for students and faculty to connect, share knowledge, and engage in academic discussions.">
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
    
@@ -57,8 +57,8 @@ $current_user = $_SESSION['student_id'];
 <?php
 include '../config.php';
 
-$statusMediaBase = "https://dprdigitalinnovations.com/mit-media-community/profile/add-story/";
-$profilePicBase = "https://dprdigitalinnovations.com/mit-media-community/sign-up/";
+$statusMediaBase = "https://mitmedia.site/profile/add-story/";
+$profilePicBase = "https://mitmedia.site/sign-up/";
 
 // Replace this with actual logged-in student ID from session or auth
 $loggedInStudentId = $_SESSION['student_id'] ?? null; 
@@ -142,7 +142,7 @@ $finalStories = array_merge($finalStories, array_values($groupedStories));
 <!-- Story Circles -->
 <div class="flex space-x-4 overflow-x-auto py-4 px-2 no-scrollbar">
     <div class="flex flex-col items-center">
-        <a href="https://dprdigitalinnovations.com/mit-media-community/profile/add-story/">
+        <a href="https://mitmedia.site/profile/add-story/">
             <div class="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center text-white text-xl font-bold">+</div>
            <span class="block text-sm text-gray-600 text-center">Your Story</span>
         </a>
@@ -213,7 +213,7 @@ function updateStoryContent() {
 
     document.getElementById('storyUserImg').src = user.img;
     document.getElementById('storyUserName').textContent = user.name;
-    document.getElementById('storyProfileLink').href = `https://dprdigitalinnovations.com/mit-media-community/home/user-profile/?student_id=${user.student_id}`;
+    document.getElementById('storyProfileLink').href = `https://mitmedia.site/home/user-profile/?student_id=${user.student_id}`;
 
     const time = new Date(story.created_at).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hour12: true });
     document.getElementById('storyViews').textContent = `${time}`;
@@ -339,9 +339,9 @@ $result = mysqli_query($conn, $query);
 
 <!-- ✅ Post Sharing Section (Shows only once) -->
 <section id="post-share" class="mb-6 bg-white p-4 shadow-md rounded-lg">
-    <a href="https://dprdigitalinnovations.com/mit-media-community/profile/new-post/" class="cursor-context-menu">
+    <a href="https://mitmedia.site/profile/new-post/" class="cursor-context-menu">
         <div class="flex items-center space-x-3">
-            <img src="https://dprdigitalinnovations.com/mit-media-community/sign-up/<?= htmlspecialchars($user_data['profile_pic']) ?>" class="w-12 h-12 rounded-full" alt="User Profile">
+            <img src="https://mitmedia.site/sign-up/<?= htmlspecialchars($user_data['profile_pic']) ?>" class="w-12 h-12 rounded-full" alt="User Profile">
             <input type="text" placeholder="Start a post" class="w-full p-2 border rounded-full focus:ring focus:ring-blue-300" readonly>
         </div>
         <div class="flex justify-around mt-3">
@@ -380,7 +380,7 @@ $result = mysqli_query($conn, $query);
 <section class="bg-white p-4 mb-4 shadow-md rounded-lg">
     <div class="flex items-center space-x-3 mb-2">
         <a href="user-profile/index.php?student_id=<?= urlencode($row['student_id']) ?>" class="flex items-center space-x-3">
-            <img src="https://dprdigitalinnovations.com/mit-media-community/sign-up/<?= htmlspecialchars($row['profile_pic']) ?>" alt="Profile" class="w-12 h-12 rounded-full object-cover">
+            <img src="https://mitmedia.site/sign-up/<?= htmlspecialchars($row['profile_pic']) ?>" alt="Profile" class="w-12 h-12 rounded-full object-cover">
             <div>
                 <h3 class="font-semibold hover:underline"><?= htmlspecialchars($row['full_name']) ?></h3>
                 <p class="text-sm text-gray-500"><?= htmlspecialchars($row['bio']) ?></p>
@@ -396,7 +396,7 @@ $result = mysqli_query($conn, $query);
     <?php if (!empty($row['media_url'])): ?>
         <?php
             $media_type = $row['media_type'] ?? 'image';
-            $media_url = "https://dprdigitalinnovations.com/mit-media-community/profile/new-post/" . htmlspecialchars($row['media_url']);
+            $media_url = "https://mitmedia.site/profile/new-post/" . htmlspecialchars($row['media_url']);
         ?>
         
         <?php if ($media_type === 'image'): ?>
@@ -520,8 +520,8 @@ function openLikePopup(postId) {
 
            data.forEach(user => {
         likeList.innerHTML += `
-            <a href="https://dprdigitalinnovations.com/mit-media-community/home/user-profile/index.php?student_id=${user.student_id}" class="flex items-center space-x-3 p-2 border-b hover:bg-gray-100">
-                <img src="https://dprdigitalinnovations.com/mit-media-community/sign-up/${user.profile_pic}" class="w-10 h-10 rounded-full" alt="Profile">
+            <a href="https://mitmedia.site/home/user-profile/index.php?student_id=${user.student_id}" class="flex items-center space-x-3 p-2 border-b hover:bg-gray-100">
+                <img src="https://mitmedia.site/sign-up/${user.profile_pic}" class="w-10 h-10 rounded-full" alt="Profile">
                 <p class="font-semibold text-gray-700">${user.full_name}</p>
             </a>
         `;
@@ -551,115 +551,6 @@ function closeLikePopup() {
         </section>
 
 <!-- External API -->
-
-<!-- 📦 Random Post Section -->
-<div id="random-posts" class="mt-10 px-4 max-w-3xl mx-auto">
-  <h2 class="text-2xl font-bold mb-6 text-center text-gray-800">✨ Explore More</h2>
-  <div id="content-feed" class="space-y-6"></div>
-
-  <!-- 🔄 Loader Spinner -->
-  <div id="loader" class="hidden text-center my-6">
-    <svg class="animate-spin h-8 w-8 text-blue-600 mx-auto" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
-      <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
-      <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z"></path>
-    </svg>
-    <p class="text-sm text-gray-600 mt-2">Loading awesome content...</p>
-  </div>
-
-  <!-- 🔘 Load More Button -->
-  <div class="text-center my-6">
-    <button id="loadMore" class="bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 px-6 rounded transition">
-      Load More
-    </button>
-  </div>
-</div>
-
-<script>
-// 📦 Facts API
-const factsAPI = 'https://api.api-ninjas.com/v1/facts?limit=1';  // You can change or use other API for facts
-const headers = {
-  'X-Api-Key': 'YOUR_API_KEY'  // Replace this with your API Key if necessary
-};
-
-// 🔄 Fetch quote, meme, or fact
-async function fetchRandomPost() {
-  const type = ["quote", "meme", "fact"][Math.floor(Math.random() * 3)];
-
-  if (type === "quote") {
-    const res = await fetch("https://api.quotable.io/random");
-    const data = await res.json();
-    return `
-      <div class="p-4 border-l-4 border-indigo-500 bg-gray-50 rounded shadow">
-        <p class="italic text-gray-700">"${data.content}"</p>
-        <p class="text-right font-semibold mt-1 text-gray-600">- ${data.author}</p>
-      </div>
-    `;
-  }
-
-  if (type === "meme") {
-    const res = await fetch("https://meme-api.com/gimme/programmingmemes");
-    const data = await res.json();
-    return `
-      <div class="p-4 border rounded bg-white shadow">
-        <img src="${data.url}" alt="Meme" class="w-full max-h-72 object-cover rounded mb-2" />
-        <h3 class="font-semibold text-gray-700 text-center">${data.title}</h3>
-      </div>
-    `;
-  }
-
-  if (type === "fact") {
-    const fact = await fetchFactFromAPI();
-    return `
-      <div class="p-4 bg-blue-50 rounded border border-blue-300 shadow">
-        <h3 class="font-bold text-blue-800 mb-2">💡 Did You Know?</h3>
-        <p class="text-gray-700">${fact}</p>
-      </div>
-    `;
-  }
-}
-
-// ⚡ Fetch facts from API
-async function fetchFactFromAPI() {
-  const response = await fetch(factsAPI, { headers });
-  const data = await response.json();
-  return data[0]?.fact || "No fact found at the moment.";
-}
-
-// ⚡ Load multiple posts
-async function loadRandomPosts(count = 4) {
-  if (window.loadingPosts) return;
-  window.loadingPosts = true;
-  document.getElementById("loader").classList.remove("hidden");
-
-  for (let i = 0; i < count; i++) {
-    try {
-      const postHTML = await fetchRandomPost();
-      document.getElementById("content-feed").insertAdjacentHTML("beforeend", postHTML);
-    } catch (err) {
-      console.error("❌ Error loading post:", err);
-    }
-  }
-
-  document.getElementById("loader").classList.add("hidden");
-  window.loadingPosts = false;
-}
-
-// 🔘 Button click for loading more posts
-document.getElementById("loadMore").addEventListener("click", () => {
-  loadRandomPosts(4);
-});
-
-// 🚀 Initial load
-loadRandomPosts(4);
-</script>
-
-
-
-
-
-</div>
-
-    
 
 <!-- Comment Popup -->
 <div id="commentPopup" class="hidden fixed inset-0 lg:left-[250px] lg:w-[calc(100%-500px)] flex items-center justify-center bg-black bg-opacity-50 z-[9999] px-4">
@@ -713,7 +604,7 @@ function loadComments(postId) {
                     commentEl.className = "flex items-start space-x-3";
 
                     commentEl.innerHTML = `
-                        <img src="https://dprdigitalinnovations.com/mit-media-community/sign-up/${c.profile_pic}" class="w-8 h-8 rounded-full object-cover" alt="${c.full_name}">
+                        <img src="https://mitmedia.site/sign-up/${c.profile_pic}" class="w-8 h-8 rounded-full object-cover" alt="${c.full_name}">
                         <div>
                             <p class="text-sm font-semibold text-gray-800">${c.full_name}</p>
                             <p class="text-sm text-gray-700">${c.comment_text}</p>

@@ -9,12 +9,12 @@ ini_set('display_errors', 1);
 
 // Check if the user is logged in
 if (!isset($_SESSION['student_id'])) {
-    header("Location: https://dprdigitalinnovations.com/mit-media-community/login/");
+    header("Location: https://mitmedia.site/login/");
     exit();
 }
 
 // ✅ Include the database connection using absolute path
-include($_SERVER['DOCUMENT_ROOT'] . '/mit-media-community/config.php');
+include($_SERVER['DOCUMENT_ROOT'] . '/config.php');
 
 // Fetch the student's profile information from the database
 $student_id = $_SESSION['student_id'];
@@ -56,15 +56,15 @@ if ($result->num_rows > 0) {
         <!-- Profile Card -->
         <div class="bg-blue-100 p-4 rounded-lg shadow-md text-center">
             <?php if (!empty($profile_image)): ?>
-                <img src="https://dprdigitalinnovations.com/mit-media-community/sign-up/<?= htmlspecialchars($profile_image) ?>" alt="Profile" class="w-16 h-16 rounded-full mx-auto">
+                <img src="https://mitmedia.site/sign-up/<?= htmlspecialchars($profile_image) ?>" alt="Profile" class="w-16 h-16 rounded-full mx-auto">
             <?php else: ?>
-                <img src="https://dprdigitalinnovations.com/mit-media-community/home/assets/default-profile.jpg" alt="Profile" class="w-16 h-16 rounded-full mx-auto">
+                <img src="https://mitmedia.site/home/assets/default-profile.jpg" alt="Profile" class="w-16 h-16 rounded-full mx-auto">
             <?php endif; ?>
             <h3 class="mt-2 font-bold text-gray-800"><?= htmlspecialchars($name) ?></h3>
             <p class="text-sm text-gray-600"><?= htmlspecialchars($course) ?> <?= htmlspecialchars($year) ?></p>
             <p class="text-sm text-gray-600"><?= htmlspecialchars($role) ?></p>
             <button class="mt-3 bg-blue-500 text-white px-4 py-1 rounded-lg text-sm hover:bg-blue-600">
-                <a href="https://dprdigitalinnovations.com/mit-media-community/profile/">View Profile</a>
+                <a href="https://mitmedia.site/profile/">View Profile</a>
             </button>
         </div>
 
@@ -72,7 +72,7 @@ if ($result->num_rows > 0) {
         <div class="bg-gray-100 p-4 rounded-lg shadow-md text-center">
             <h3 class="font-bold text-gray-800">⚙️ Settings</h3>
             <ul class="mt-2 space-y-2 text-sm text-gray-700">
-                <li class="hover:text-blue-500 cursor-pointer"><a href="https://dprdigitalinnovations.com/mit-media-community/setting/change-password/">🔒 Change Password</a></li>
+                <li class="hover:text-blue-500 cursor-pointer"><a href="https://mitmedia.site/setting/change-password/">🔒 Change Password</a></li>
                 <li class="hover:text-blue-500 cursor-pointer">🎨 Theme Preferences</li>
                 <li class="hover:text-blue-500 cursor-pointer">📋 Account Settings</li>
             </ul>
@@ -84,8 +84,8 @@ if ($result->num_rows > 0) {
             <ul class="mt-2 space-y-2 text-sm text-gray-700 text-center">
                 <li>📢 New Announcement</li>
                 <li>📅 Event Tomorrow</li>
-                <li><a href="https://dprdigitalinnovations.com/mit-media-community/friends/friends-request/">👥 Friends Request</a></li>
-                <li><a href="https://dprdigitalinnovations.com/mit-media-community/message/">📝 New Message</a></li>
+                <li><a href="https://mitmedia.site/friends/friends-request/">👥 Friends Request</a></li>
+                <li><a href="https://mitmedia.site/message/">📝 New Message</a></li>
             </ul>
         </div>
 
@@ -93,7 +93,7 @@ if ($result->num_rows > 0) {
         <div class="bg-gray-200 p-4 rounded-lg shadow-md text-center">
             <h3 class="font-bold text-gray-800">🚪 Logout</h3>
             <button class="mt-3 bg-red-500 text-white px-4 py-1 rounded-lg text-sm hover:bg-red-600">
-                <a href="https://dprdigitalinnovations.com/mit-media-community/logout/">Logout</a>
+                <a href="https://mitmedia.site/logout/">Logout</a>
             </button>
         </div>
 

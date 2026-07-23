@@ -6,7 +6,7 @@ ini_set('display_errors', 1);
 // Check if the user is logged ing
 
 if (!isset($_SESSION['student_id'])) {
-    header("Location: https://dprdigitalinnovations.com/mit-media-community/login/");
+    header("Location: https://mitmedia.site/login/");
     exit();
 }
 
@@ -55,7 +55,7 @@ $friends_count = is_array($friends) ? count($friends) : 0;
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Student Profile - MIT Media Community</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link rel="icon" type="image/x-icon" href="https://dprdigitalinnovations.com/mit-media-community/home/assets/logo.png">
+    <link rel="icon" type="image/x-icon" href="https://mitmedia.site/home/assets/logo.png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <style>
@@ -77,7 +77,7 @@ $friends_count = is_array($friends) ? count($friends) : 0;
 
     <div class="relative h-35 sm:h-60 md:h-60 bg-blue-500">
         <!-- Cover Photo -->
-        <img src="https://dprdigitalinnovations.com/mit-media-community/sign-up/<?php echo $cover_photo; ?>" 
+        <img src="https://mitmedia.site/sign-up/<?php echo $cover_photo; ?>" 
             class="w-full h-full ">
 
         <!-- Username and Three-Dot Menu -->
@@ -89,7 +89,7 @@ $friends_count = is_array($friends) ? count($friends) : 0;
         </div>
 
         <!-- Profile Picture -->
-        <img src="https://dprdigitalinnovations.com/mit-media-community/sign-up/<?php echo $profile_pic; ?>" 
+        <img src="https://mitmedia.site/sign-up/<?php echo $profile_pic; ?>" 
             alt="Profile Picture" 
             class="absolute bottom-[-40px] left-4 w-20 h-20 sm:w-20 sm:h-20 rounded-full border-4 border-white shadow-md object-cover">
     </div>
@@ -107,7 +107,7 @@ $friends_count = is_array($friends) ? count($friends) : 0;
                     </div>
                     
                     <div class="flex items-center space-x-2 mt-2">
-                    <a href="https://dprdigitalinnovations.com/mit-media-community/profile/friends/">
+                    <a href="https://mitmedia.site/profile/friends/">
                         <span class="text-gray-600">👥 Friends:</span>
                         <span class="font-semibold text-gray-800"><?php echo $friends_count; ?></span>
                     </a>
@@ -177,8 +177,8 @@ if ($student_id) {
 
             $profile_pic = htmlspecialchars($post['profile_pic'], ENT_QUOTES, 'UTF-8');
             $profile_pic_path = !empty($profile_pic) 
-                ? "https://dprdigitalinnovations.com/mit-media-community/sign-up/$profile_pic" 
-                : "https://dprdigitalinnovations.com/mit-media-community/default-profile.png";
+                ? "https://mitmedia.site/sign-up/$profile_pic" 
+                : "https://mitmedia.site/default-profile.png";
 
             // Check if current user liked the post
             $liked_query = mysqli_query($conn, "SELECT * FROM likes WHERE post_id = {$post['id']} AND student_id = '$student_id'");
@@ -221,7 +221,7 @@ if ($student_id) {
                 <?php } ?>
 
                 <?php if (!empty($media_url)) { 
-                    $media_src = "https://dprdigitalinnovations.com/mit-media-community/profile/new-post/$media_url"; 
+                    $media_src = "https://mitmedia.site/profile/new-post/$media_url"; 
                     if ($media_type === 'image') { ?>
                         <img src="<?php echo $media_src; ?>" class="mt-3 rounded-lg max-h-90 mx-auto max-w-full">
                     <?php } elseif ($media_type === 'video') { ?>
@@ -355,8 +355,8 @@ function openLikePopup(postId) {
 
            data.forEach(user => {
         likeList.innerHTML += `
-            <a href="https://dprdigitalinnovations.com/mit-media-community/home/user-profile/index.php?student_id=${user.student_id}" class="flex items-center space-x-3 p-2 border-b hover:bg-gray-100">
-                <img src="https://dprdigitalinnovations.com/mit-media-community/sign-up/${user.profile_pic}" class="w-10 h-10 rounded-full" alt="Profile">
+            <a href="https://mitmedia.site/home/user-profile/index.php?student_id=${user.student_id}" class="flex items-center space-x-3 p-2 border-b hover:bg-gray-100">
+                <img src="https://mitmedia.site/sign-up/${user.profile_pic}" class="w-10 h-10 rounded-full" alt="Profile">
                 <p class="font-semibold text-gray-700">${user.full_name}</p>
             </a>
         `;
@@ -502,7 +502,7 @@ function loadComments(postId) {
                     commentEl.className = "flex items-start space-x-3";
 
                     commentEl.innerHTML = `
-                        <img src="https://dprdigitalinnovations.com/mit-media-community/sign-up/${c.profile_pic}" class="w-8 h-8 rounded-full object-cover" alt="${c.full_name}">
+                        <img src="https://mitmedia.site/sign-up/${c.profile_pic}" class="w-8 h-8 rounded-full object-cover" alt="${c.full_name}">
                         <div>
                             <p class="text-sm font-semibold text-gray-800">${c.full_name}</p>
                             <p class="text-sm text-gray-700">${c.comment_text}</p>

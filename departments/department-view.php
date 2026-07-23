@@ -4,7 +4,7 @@ ini_set('display_errors', 1);
 
 session_start();
 if (!isset($_SESSION['student_id'])) {
-    header("Location: https://dprdigitalinnovations.com/mit-media-community/login/");
+    header("Location: https://mitmedia.site/login/");
     exit();
 }
 
@@ -37,7 +37,7 @@ if ($notes_result && mysqli_num_rows($notes_result) > 0) {
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title><?= $dept ? htmlspecialchars($dept['full_name']) : 'Department'; ?> - MIT Media Community</title>
-  <link rel="icon" type="image/x-icon" href="https://dprdigitalinnovations.com/mit-media-community/home/assets/logo.png">
+  <link rel="icon" type="image/x-icon" href="https://mitmedia.site/home/assets/logo.png">
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 <body class="bg-gray-100 h-screen flex">
@@ -58,7 +58,7 @@ if ($notes_result && mysqli_num_rows($notes_result) > 0) {
           <div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition">
             <h3 class="text-lg font-semibold text-blue-600"><?= htmlspecialchars($note['title']) ?></h3>
             <p class="text-sm text-gray-500 mt-1">Uploaded at: <?= date("M d, Y H:i", strtotime($note['uploaded_at'])) ?></p>
-            <a href="https://dprdigitalinnovations.com/mit-media-community/admin/departments/<?= htmlspecialchars($note['file_path']) ?>" target="_blank" class="inline-block mt-3 px-4 py-2 bg-green-500 text-white rounded hover:bg-green-600">
+            <a href="https://mitmedia.site/admin/departments/<?= htmlspecialchars($note['file_path']) ?>" target="_blank" class="inline-block mt-3 px-4 py-2 bg-green-500 text-white rounded hover:bg-green-600">
               📄 View Material
             </a>
           </div>

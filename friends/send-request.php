@@ -63,7 +63,7 @@ if ($senderId && $receiverId) {
             $mail->Body = <<<EOD
                         <div style="max-width: 600px; margin: auto; font-family: Arial, sans-serif; border: 1px solid #ddd; padding: 20px; border-radius: 10px; background-color: #f9f9f9;">
                             <div style="text-align: center; margin-bottom: 20px;">
-                                <img src="https://dprdigitalinnovations.com/mit-media-community/home/assets/logo.png" alt="MIT Logo" style="width: 120px;">
+                                <img src="https://mitmedia.site/home/assets/logo.png" alt="MIT Logo" style="width: 120px;">
                             </div>
                             <h2 style="color: #333;">Hello {$receiverName},</h2>
                             <p style="font-size: 16px; color: #555;">

@@ -1,7 +1,7 @@
 <?php
 session_start();
 if (!isset($_SESSION['student_id'])) {
-    header("Location: https://dprdigitalinnovations.com/mit-media-community/login/");
+    header("Location: https://mitmedia.site/login/");
     exit();
 }
 
@@ -26,7 +26,7 @@ $result = $query->get_result();
     <meta charset="UTF-8">
     <title>Friend Requests - MIT Media Community</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" href="https://dprdigitalinnovations.com/mit-media-community/home/assets/logo.png">
+    <link rel="icon" href="https://mitmedia.site/home/assets/logo.png">
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 <body class="bg-gray-100 h-screen flex">
@@ -59,7 +59,7 @@ $result = $query->get_result();
         <?php while ($row = $result->fetch_assoc()): ?>
             <?php
                 $profilePic = htmlspecialchars($row['profile_pic']);
-                $fullProfilePath = "https://dprdigitalinnovations.com/mit-media-community/sign-up/" . $profilePic;
+                $fullProfilePath = "https://mitmedia.site/sign-up/" . $profilePic;
             ?>
             <div class="bg-white rounded-lg shadow p-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
                 <div class="flex items-center gap-4">
@@ -73,7 +73,7 @@ $result = $query->get_result();
                     </div>
                 </div>
                 <div class="flex flex-col sm:flex-row sm:items-center gap-2">
-                    <a href="https://dprdigitalinnovations.com/mit-media-community/home/user-profile/index.php?student_id=<?= $row['student_id'] ?>" class="bg-blue-500 hover:bg-blue-600 text-white px-4 py-1 rounded text-sm text-center">View Profile</a>
+                    <a href="https://mitmedia.site/home/user-profile/index.php?student_id=<?= $row['student_id'] ?>" class="bg-blue-500 hover:bg-blue-600 text-white px-4 py-1 rounded text-sm text-center">View Profile</a>
                     <form action="handle_friend_action.php" method="POST">
                         <input type="hidden" name="request_id" value="<?= $row['id'] ?>">
                         <input type="hidden" name="action" value="accept">

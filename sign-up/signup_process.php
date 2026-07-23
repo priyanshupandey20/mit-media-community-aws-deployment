@@ -148,7 +148,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             // Email Content
             $mail->isHTML(true);
             $mail->Subject = "Your MIT Media Community Account is Pending Approval";
-            $logo_url = 'https://dprdigitalinnovations.com/mit-media-community/home/assets/logo.png'; 
+            $logo_url = 'https://mitmedia.site/home/assets/logo.png'; 
            $mail->Body = "<div style='text-align: center; font-family: Arial, sans-serif;'>
                 <img src='$logo_url' alt='MIT Media Community' style='width: 150px; margin-bottom: 20px;'>
                 <h3>Dear $full_name,</h3>

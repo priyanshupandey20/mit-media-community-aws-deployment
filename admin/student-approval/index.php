@@ -2,7 +2,7 @@
 session_start();
 
 if (!isset($_SESSION['mitmediacommunity'])) {
-    header("Location: https://dprdigitalinnovations.com/mit-media-community/admin/login/");
+    header("Location: https://mitmedia.site/admin/login/");
     exit();
 }
 
@@ -19,7 +19,7 @@ $result = $conn->query($sql);
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Student Approval - MIT Media Community</title>
-    <link rel="icon" type="image/x-icon" href="https://dprdigitalinnovations.com/mit-media-community/home/assets/logo.png">
+    <link rel="icon" type="image/x-icon" href="https://mitmedia.site/home/assets/logo.png">
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <style>
         .active {
@@ -114,11 +114,11 @@ $result = $conn->query($sql);
                 <p class="col-span-2"><strong>Bio:</strong> ${student.bio || 'N/A'}</p>
                 <div class="flex justify-between items-center mt-4">
                     <div class="text-center">
-                        <img src="https://dprdigitalinnovations.com/mit-media-community/sign-up/${student.profile_pic}" class="w-24 h-24 rounded-full mx-auto shadow-md" alt="Profile Picture">
+                        <img src="https://mitmedia.site/sign-up/${student.profile_pic}" class="w-24 h-24 rounded-full mx-auto shadow-md" alt="Profile Picture">
                         <p class="text-sm text-gray-600 mt-2">Profile Picture</p>
                     </div>
                     <div class="text-center">
-                        <img src="https://dprdigitalinnovations.com/mit-media-community/sign-up/${student.college_id}" class="w-24 h-24 mx-auto shadow-md border" alt="College ID Card">
+                        <img src="https://mitmedia.site/sign-up/${student.college_id}" class="w-24 h-24 mx-auto shadow-md border" alt="College ID Card">
                         <p class="text-sm text-gray-600 mt-2">College ID Card</p>
                     </div>
                 </div>

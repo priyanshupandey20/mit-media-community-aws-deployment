@@ -1,17 +1,23 @@
 <?php
-// Database configuration
-$servername = "sql307.infinityfree.com"; // MySQL Hostname
-$username = "if0_34879208";             // MySQL Username
-$password = "0DblAsrVr0RW5m";           // MySQL Password
-$database = "if0_34879208_mitmedia";    // Database Name
 
-// Create a connection
+$servername = "database-1.czu02eo2ohpy.ap-south-1.rds.amazonaws.com";
+$username = "admin";
+$password = "admin12345";
+$database = "mit_media";
+
 $conn = new mysqli($servername, $username, $password, $database);
 
-// Check connection
 if ($conn->connect_error) {
     die("Connection failed: " . $conn->connect_error);
-} else {
-    // echo "Database connected successfully"; // Uncomment for testing
 }
+
+// UTF8MB4 SUPPORT FOR EMOJIS
+$conn->set_charset("utf8mb4");
+mysqli_set_charset($conn, "utf8mb4");
+
+// MYSQL SESSION
+$conn->query("SET NAMES utf8mb4");
+$conn->query("SET CHARACTER SET utf8mb4");
+$conn->query("SET SESSION collation_connection = 'utf8mb4_unicode_ci'");
+
 ?>

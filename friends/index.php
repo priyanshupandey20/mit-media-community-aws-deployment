@@ -58,7 +58,7 @@ while ($row = $result->fetch_assoc()) {
 <head>
     <meta charset="UTF-8">
     <title>Friends - MIT Media Community</title>
-    <link rel="icon" type="image/x-icon" href="https://dprdigitalinnovations.com/mit-media-community/home/assets/logo.png">
+    <link rel="icon" type="image/x-icon" href="https://mitmedia.site/home/assets/logo.png">
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 <body class="bg-gray-100 h-screen flex">
@@ -105,7 +105,7 @@ while ($row = $result->fetch_assoc()) {
 
             <!-- Profile Image & Info -->
             <div class="flex items-center space-x-4 w-full sm:w-auto">
-                <img src="https://dprdigitalinnovations.com/mit-media-community/sign-up/<?= htmlspecialchars($student['profile_pic']) ?>"
+                <img src="https://mitmedia.site/sign-up/<?= htmlspecialchars($student['profile_pic']) ?>"
                      class="w-14 h-14 rounded-full object-cover" alt="Profile">
                 <div>
                     <h3 class="text-lg font-semibold text-gray-800"><?= htmlspecialchars($student['full_name']) ?></h3>

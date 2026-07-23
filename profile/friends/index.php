@@ -65,7 +65,7 @@ if (!empty($friendsString)) {
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Student Profile - MIT Media Community</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link rel="icon" type="image/x-icon" href="https://dprdigitalinnovations.com/mit-media-community/home/assets/logo.png">
+    <link rel="icon" type="image/x-icon" href="https://mitmedia.site/home/assets/logo.png">
 </head>
 <body class="bg-gray-100 h-screen flex">
     
@@ -113,7 +113,7 @@ if (!empty($friendsString)) {
 
                 <!-- Profile Picture & Info -->
                 <div class="flex items-center space-x-4">
-                    <img src="https://dprdigitalinnovations.com/mit-media-community/sign-up/<?= htmlspecialchars($friend['profile_pic']) ?>" 
+                    <img src="https://mitmedia.site/sign-up/<?= htmlspecialchars($friend['profile_pic']) ?>" 
                          alt="Profile" 
                          class="w-14 h-14 rounded-full object-cover flex-shrink-0">
                     <div>
@@ -125,12 +125,12 @@ if (!empty($friendsString)) {
 
                 <!-- Action Buttons -->
                 <div class="flex flex-wrap sm:flex-nowrap justify-start sm:justify-end gap-2">
-                    <a href="https://dprdigitalinnovations.com/mit-media-community/home/user-profile/index.php?student_id=<?= $friend['student_id'] ?>" 
+                    <a href="https://mitmedia.site/home/user-profile/index.php?student_id=<?= $friend['student_id'] ?>" 
                        class="bg-blue-500 hover:bg-blue-600 text-white px-4 py-1 rounded text-sm text-center">
                         View Profile
                     </a>
                     
-                    <a href="https://dprdigitalinnovations.com/mit-media-community/message/message-bot/?friend_id=<?= $friend['student_id'] ?>" 
+                    <a href="https://mitmedia.site/message/message-bot/?friend_id=<?= $friend['student_id'] ?>" 
                     class="bg-green-500 hover:bg-green-600 text-white px-3 py-1 rounded-lg text-sm">
                     Message
                     </a>

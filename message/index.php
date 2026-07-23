@@ -8,7 +8,7 @@ if (session_status() === PHP_SESSION_NONE) {
 }
 
 if (!isset($_SESSION['student_id'])) {
-    header("Location: https://dprdigitalinnovations.com/mit-media-community/login/");
+    header("Location: https://mitmedia.site/login/");
     exit();
 }
 
@@ -66,7 +66,7 @@ $unreadStmt->close();
     <title>Message - MIT Media Community</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4">
-    <link rel="icon" type="image/x-icon" href="https://dprdigitalinnovations.com/mit-media-community/home/assets/logo.png">
+    <link rel="icon" type="image/x-icon" href="https://mitmedia.site/home/assets/logo.png">
 </head>
 <body class="bg-gray-100 h-screen flex">
 
@@ -89,7 +89,7 @@ $unreadStmt->close();
         <div class="divide-y overflow-y-auto max-h-[70vh] bg-gray-50" id="chatList">
             <?php foreach ($users as $user): 
                 $fullName = htmlspecialchars($user['full_name']);
-                $profile = 'https://dprdigitalinnovations.com/mit-media-community/sign-up/' . htmlspecialchars($user['profile_pic']);
+                $profile = 'https://mitmedia.site/sign-up/' . htmlspecialchars($user['profile_pic']);
                 $lastMessage = htmlspecialchars($user['last_message'] ?? '');
                 $time = $user['last_time'] ? date("g:i A, d M", strtotime($user['last_time'])) : "";
                 $unread = $unreadCounts[$user['student_id']] ?? 0;

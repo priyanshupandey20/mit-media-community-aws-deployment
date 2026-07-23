@@ -6,7 +6,7 @@ header('Content-Type: application/json');
 
 $data = json_decode(file_get_contents('php://input'), true);
 $mediaUrl = $data['mediaUrl'] ?? null;
-$baseUrl = "https://dprdigitalinnovations.com/mit-media-community/profile/add-story/";
+$baseUrl = "https://mitmedia.site/profile/add-story/";
 
 if (!$mediaUrl) {
     echo json_encode(['success' => false, 'message' => 'Media URL is required']);

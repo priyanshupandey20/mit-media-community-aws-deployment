@@ -70,7 +70,7 @@ if (!empty($friends)) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Friends - MIT Media Community</title>
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  <link rel="icon" href="https://dprdigitalinnovations.com/mit-media-community/home/assets/logo.png" type="image/x-icon">
+  <link rel="icon" href="https://mitmedia.site/home/assets/logo.png" type="image/x-icon">
 </head>
 <body class="bg-gray-100 h-screen flex">
 
@@ -112,7 +112,7 @@ if (!empty($friends)) {
                  data-name="<?= htmlspecialchars($friend['full_name']) ?>"
                  data-id="<?= htmlspecialchars($friend['student_id']) ?>">
 
-                <img src="https://dprdigitalinnovations.com/mit-media-community/sign-up/<?= htmlspecialchars($friend['profile_pic']) ?>" alt="Profile"
+                <img src="https://mitmedia.site/sign-up/<?= htmlspecialchars($friend['profile_pic']) ?>" alt="Profile"
                      class="w-14 h-14 rounded-full object-cover">
                 <div class="flex-1">
                     <h3 class="text-lg font-semibold text-gray-800"><?= htmlspecialchars($friend['full_name']) ?></h3>
@@ -120,7 +120,7 @@ if (!empty($friends)) {
                     <p class="text-gray-600 text-sm"><?= htmlspecialchars($friend['course']) ?></p>
                 </div>
                 <div class="flex space-x-2">
-                    <a href="/mit-media-community/home/user-profile/index.php?student_id=<?= $friend['student_id'] ?>"
+                    <a href="/home/user-profile/index.php?student_id=<?= $friend['student_id'] ?>"
                        class="bg-blue-500 hover:bg-blue-600 text-white px-4 py-1 rounded text-sm">View Profile</a>
                     <?php if ($student_id === $_SESSION['student_id']): ?>
                         <button class="bg-green-500 text-white px-3 py-1 rounded-lg">Message</button>

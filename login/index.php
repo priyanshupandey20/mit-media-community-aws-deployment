@@ -34,7 +34,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             elseif ($password === $user['password']) {
                 $_SESSION['student_id'] = $user['student_id'];
                 $_SESSION['student_name'] = $user['full_name'];
-                header("Location: https://dprdigitalinnovations.com/mit-media-community/home/");
+                header("Location: https://mitmedia.site/home/");
                 exit();
             } 
             else {
@@ -87,7 +87,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                 <a href="#" class="text-red-600 hover:underline">Forgot Password?</a>
             </p>
             
-            <p class="text-center text-gray-700 mt-2">Don't have an account? <a href="https://dprdigitalinnovations.com/mit-media-community/sign-up/" class="text-blue-600 hover:underline">Sign up here</a></p>
+            <p class="text-center text-gray-700 mt-2">Don't have an account? <a href="https://mitmedia.site/sign-up/" class="text-blue-600 hover:underline">Sign up here</a></p>
         </form>
     </div>
     

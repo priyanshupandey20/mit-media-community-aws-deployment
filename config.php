@@ -1,9 +1,10 @@
 <?php
 // Database configuration
-$servername = "sql307.infinityfree.com"; // MySQL Hostname
-$username = "if0_34879208";              // MySQL Username
-$password = "0DblAsrVr0RW5m";            // MySQL Password
-$database = "if0_34879208_mitmedia";     // Database Name
+$servername = "database-1.czu02eo2ohpy.ap-south-1.rds.amazonaws.com";
+$username = "admin";
+$password = "admin12345";
+$database = "mit_media";
+
 
 // Set PHP timezone to your local time
 date_default_timezone_set('Asia/Kolkata'); // Change to your preferred timezone
